@@ -1,0 +1,30 @@
+{
+  "todos": [
+    {
+      "id": 1762943165132,
+      "text": "jjfgjgfj",
+      "completed": false,
+      "createdAt": "2025-11-12T10:26:05.132Z"
+    }
+  ],
+  "categories": {
+    "android": [
+      {
+        "id": 1762943139541,
+        "name": "Bikal",
+        "time": 3,
+        "createdAt": "2025-11-12T10:25:39.541Z"
+      },
+      {
+        "id": 1762943154761,
+        "name": "dfsfdfgds",
+        "time": 0,
+        "createdAt": "2025-11-12T10:25:54.761Z"
+      }
+    ],
+    "iot": [],
+    "backend": [],
+    "study": []
+  },
+  "lastSaved": "2025-11-12T10:35:28.555Z"
+}

@@ -1,0 +1,21 @@
+{
+  "todos": [],
+  "categories": {
+    "android": [],
+    "iot": [],
+    "backend": [],
+    "study": []
+  },
+  "plans": [
+    {
+      "id": 1762943944248,
+      "title": "Android",
+      "description": "",
+      "date": "2025-11-12",
+      "category": "android",
+      "completed": false,
+      "createdAt": "2025-11-12T10:39:04.248Z"
+    }
+  ],
+  "lastSaved": "2025-11-12T10:52:34.342Z"
+}
